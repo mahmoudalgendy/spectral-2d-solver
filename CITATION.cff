@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this tool in academic work, please cite it as below."
+title: "حلّال طيفي ثنائي الأبعاد (Two-Dimensional Spectral Galerkin Solver)"
+type: software
+authors:
+  - family-names: "Al Gendy"
+    given-names: "Mahmoud"
+version: "1.3"
+date-released: "2026-12-08"
+license: MIT
+url: "https://files.instinct.com/5ltx9oqd7d2x"
+abstract: "A single-page browser tool that solves the 2D Poisson problem on the square with homogeneous Dirichlet conditions, using a Legendre-Jacobi spectral Galerkin method: basis phi_i = P_i - P_{i+2}, Jacobi test functions psi_j = P_j^(1,1), weight w(z) = z(L-z), Gauss-Legendre quadrature, and a direct dense solve of the (N+1)^2 system. Reports measured error against closed-form solutions for four preset problems, with an error map, a diagonal error table and a seven-point convergence study."
+keywords:
+  - "spectral methods"
+  - "Galerkin method"
+  - "Legendre polynomials"
+  - "Jacobi polynomials"
+  - "Poisson equation"
+  - "numerical analysis"
