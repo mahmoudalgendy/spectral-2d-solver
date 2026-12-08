@@ -33,23 +33,23 @@ $$\nabla^{2} u(x,y) = S(x,y) \quad \text{in } \Omega=(0,L)^{2}, \qquad u = 0 \qu
 
 **1. دالة المستودع (repository test function).** دالة اختبار مصنوعة بحيث تختبر الطريقة على حل ليس متعددا:
 
-$$v = \sin x\,\sinh y - \frac{L\,y\,\sin x\,\sinh L + L\,x\,\sin L\,\sinh y - x\,y\,\sin L\,\sinh L}{L^{2}}$$
+$$v = \sin x \sinh y - \frac{L y \sin x \sinh L + L x \sin L \sinh y - x y \sin L \sinh L}{L^{2}}$$
 
-$$S = \frac{y\,\sin x\,\sinh L - x\,\sin L\,\sinh y}{L}$$
+$$S = \frac{y \sin x \sinh L - x \sin L \sinh y}{L}$$
 
 **2. موجة جيبية m×n.** الحل التحليلي المعروف لمعادلة القيمة الذاتية:
 
-$$v = \sin\!\left(\frac{m\pi x}{L}\right)\sin\!\left(\frac{n\pi y}{L}\right), \qquad S = -\left[\left(\frac{m\pi}{L}\right)^{2}+\left(\frac{n\pi}{L}\right)^{2}\right] v$$
+$$v = \sin\left(\frac{m\pi x}{L}\right)\sin\left(\frac{n\pi y}{L}\right), \qquad S = -\left[\left(\frac{m\pi}{L}\right)^{2}+\left(\frac{n\pi}{L}\right)^{2}\right] v$$
 
 **3. كثيرة حدود.** الحل متعدد الحدود من الدرجة الرابعة، وهو داخل فضاء التقريب نفسه:
 
-$$v = \frac{16\,x(L-x)\,y(L-y)}{L^{4}}, \qquad S = -\frac{32\left[y(L-y)+x(L-x)\right]}{L^{4}}$$
+$$v = \frac{16 x(L-x) y(L-y)}{L^{4}}, \qquad S = -\frac{32\left[y(L-y)+x(L-x)\right]}{L^{4}}$$
 
 **4. أسي × جيب.** حل تحليلي يجمع دالة أسية في اتجاه ودالة جيبية في الاتجاه الآخر:
 
-$$g(x) = e^{x} - 1 - \frac{x}{L}\left(e^{L}-1\right), \qquad v = g(x)\sin\!\left(\frac{\pi y}{L}\right)$$
+$$g(x) = e^{x} - 1 - \frac{x}{L}\left(e^{L}-1\right), \qquad v = g(x)\sin\left(\frac{\pi y}{L}\right)$$
 
-$$S = \left[e^{x}-\left(\frac{\pi}{L}\right)^{2} g(x)\right]\sin\!\left(\frac{\pi y}{L}\right)$$
+$$S = \left[e^{x}-\left(\frac{\pi}{L}\right)^{2} g(x)\right]\sin\left(\frac{\pi y}{L}\right)$$
 
 الدالة g(x) مختارة بحيث g(0) = g(L) = 0، فيتحقق الشرط الحدودي تلقائيا.
 
@@ -59,7 +59,7 @@ $$S = \left[e^{x}-\left(\frac{\pi}{L}\right)^{2} g(x)\right]\sin\!\left(\frac{\p
 
 الحل يكتب كمجموع منته:
 
-$$u_{N}(x,y) = \sum_{i=0}^{N}\sum_{j=0}^{N} c_{ij}\,\varphi_{i}(x)\,\varphi_{j}(y)$$
+$$u_{N}(x,y) = \sum_{i=0}^{N}\sum_{j=0}^{N} c_{ij} \varphi_{i}(x) \varphi_{j}(y)$$
 
 دوال الأساس هي فرق بين كثيرتي ليجندر متتاليتين:
 
@@ -69,7 +69,7 @@ $$\varphi_{i}(\xi) = P_{i}(\xi) - P_{i+2}(\xi), \qquad \xi = \frac{2x}{L}-1$$
 
 دوال الاختبار هي كثيرات جاكوبي بمعاملين α = β = 1:
 
-$$\psi_{j}(\xi) = P_{j}^{(1,1)}(\xi) = \frac{2}{j+2}\,P'_{j+1}(\xi)$$
+$$\psi_{j}(\xi) = P_{j}^{(1,1)}(\xi) = \frac{2}{j+2} P'_{j+1}(\xi)$$
 
 دالة الوزن في الصيغة الضعيفة هي:
 
@@ -81,11 +81,11 @@ $$w(z) = z(L-z)$$
 
 شرط جاليركين أن يكون الباقي متعامدا على كل دوال الاختبار:
 
-$$\int_{0}^{L}\!\!\int_{0}^{L} w(x)\,w(y)\left(\frac{\partial^{2}u_{N}}{\partial x^{2}}+\frac{\partial^{2}u_{N}}{\partial y^{2}}-S\right)\psi_{r}(x)\,\psi_{s}(y)\,dx\,dy = 0$$
+$$\int_{0}^{L}\int_{0}^{L} w(x) w(y)\left(\frac{\partial^{2}u_{N}}{\partial x^{2}}+\frac{\partial^{2}u_{N}}{\partial y^{2}}-S\right)\psi_{r}(x) \psi_{s}(y) dx dy = 0$$
 
 لأن الأساس والدوال الاختبارية منفصلان في الاتجاهين، تتجزأ المصفوفة إلى مصفوفتين أحاديتي البعد:
 
-$$A_{ir} = \int_{0}^{L} w(x)\,\varphi''_{i}(x)\,\psi_{r}(x)\,dx, \qquad M_{ir} = \int_{0}^{L} w(x)\,\varphi_{i}(x)\,\psi_{r}(x)\,dx$$
+$$A_{ir} = \int_{0}^{L} w(x) \varphi''_{i}(x) \psi_{r}(x) dx, \qquad M_{ir} = \int_{0}^{L} w(x) \varphi_{i}(x) \psi_{r}(x) dx$$
 
 ثم تجمع المصفوفة الكلية بضرب كرونيكر (Kronecker product):
 
@@ -93,7 +93,7 @@ $$K = A \otimes M + M \otimes A$$
 
 وحجمها (N+1)² × (N+1)²، والطرف الأيمن F ينتج من إسقاط S على دوال الاختبار:
 
-$$F_{rs} = \int_{0}^{L}\!\!\int_{0}^{L} w(x)\,w(y)\,S(x,y)\,\psi_{r}(x)\,\psi_{s}(y)\,dx\,dy$$
+$$F_{rs} = \int_{0}^{L}\int_{0}^{L} w(x) w(y) S(x,y) \psi_{r}(x) \psi_{s}(y) dx dy$$
 
 المشتقة الثانية في اتجاه x تحتاج معامل سلسلة القاعدة، لأن ξ = 2x/L − 1، أي أن d²/dx² = (4/L²) d²/dξ². هذا المعامل مضمّن داخل A.
 
@@ -177,7 +177,7 @@ $$F_{rs} = \int_{0}^{L}\!\!\int_{0}^{L} w(x)\,w(y)\,S(x,y)\,\psi_{r}(x)\,\psi_{s
 
 الخطأ الأقصى يحسب تلقائيا عند N = 2, 4, 6, 8, 10, 12, 16 (7 نقاط)، ثم ترسم النقاط على مقياس لوغاريتمي-لوغاريتمي وتقاس الرتبة p من الميل:
 
-$$e_{N} = \max_{(x,y)\in\Omega}|u-u_{N}| \approx C\,N^{-p}$$
+$$e_{N} = \max_{(x,y)\in\Omega}|u-u_{N}| \approx C N^{-p}$$
 
 | N | عدد المجهولات | max \|u − v\| | L2 \|u − v\| |
 |---|---|---|
